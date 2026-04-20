@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="tesla-mcp-server">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0c"/>
+      <stop offset="1" stop-color="#17181b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e82127"/>
+      <stop offset="1" stop-color="#ff3b3b"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#dots)"/>
+
+  <!-- Logo mark -->
+  <g transform="translate(96, 100)">
+    <rect width="120" height="120" rx="26" fill="url(#accent)" filter="url(#glow)"/>
+    <!-- stylized T -->
+    <rect x="28" y="34" width="64" height="14" rx="3" fill="#ffffff"/>
+    <rect x="53" y="34" width="14" height="58" rx="3" fill="#ffffff"/>
+    <!-- MCP connection nodes -->
+    <circle cx="-18" cy="60" r="6" fill="#ffffff" opacity="0.9"/>
+    <circle cx="138" cy="60" r="6" fill="#ffffff" opacity="0.9"/>
+    <line x1="-12" y1="60" x2="0" y2="60" stroke="#ffffff" stroke-width="2" opacity="0.45"/>
+    <line x1="120" y1="60" x2="132" y2="60" stroke="#ffffff" stroke-width="2" opacity="0.45"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="290" y="172" fill="#f5f5f7"
+        font-family="ui-monospace, SFMono-Regular, Menlo, 'Cascadia Mono', Consolas, monospace"
+        font-size="60" font-weight="600" letter-spacing="-1.5">tesla-mcp-server</text>
+  <text x="292" y="212" fill="#8a8d93"
+        font-family="ui-monospace, SFMono-Regular, Menlo, 'Cascadia Mono', Consolas, monospace"
+        font-size="20" letter-spacing="0">Control your Tesla via the Model Context Protocol</text>
+
+  <!-- Tag row -->
+  <g transform="translate(292, 236)" font-family="ui-monospace, SFMono-Regular, Menlo, 'Cascadia Mono', Consolas, monospace" font-size="13" fill="#bfc2c8">
+    <rect x="0" y="0" width="88" height="26" rx="13" fill="#ffffff" opacity="0.06"/>
+    <text x="44" y="17" text-anchor="middle">Fleet API</text>
+
+    <rect x="100" y="0" width="80" height="26" rx="13" fill="#ffffff" opacity="0.06"/>
+    <text x="140" y="17" text-anchor="middle">Node 20+</text>
+
+    <rect x="192" y="0" width="96" height="26" rx="13" fill="#ffffff" opacity="0.06"/>
+    <text x="240" y="17" text-anchor="middle">MIT License</text>
+
+    <rect x="300" y="0" width="72" height="26" rx="13" fill="#ffffff" opacity="0.06"/>
+    <text x="336" y="17" text-anchor="middle">stdio</text>
+  </g>
+
+  <!-- Corner accent line -->
+  <line x1="0" y1="319" x2="1200" y2="319" stroke="url(#accent)" stroke-width="2"/>
+</svg>
